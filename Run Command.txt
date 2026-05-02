@@ -1,0 +1,4 @@
+1.traffic-ai-backend
+uvicorn main:app --reload --port 8000
+2.traffic-backend
+3.uvicorn main:app --reload --port 8001
